@@ -1,12 +1,12 @@
 # PipeIt Weekend: My CI/CD Pipeline
 
-[![CI/CD Pipeline](https://github.com/samueleze1/pipeit-weekend/actions/workflows/pipeline.yml/badge.svg)](https://github.com/samueleze1/pipeit-weekend/actions/workflows/pipeline.yml)
+[![CI/CD Pipeline](https://github.com/samueleze1/2.-Repository-name-pipeit-weekend/actions/workflows/pipeline.yml/badge.svg)](https://github.com/samueleze1/2.-Repository-name-pipeit-weekend/actions/workflows/pipeline.yml)
 
 **Live Site:** https://samueleze1.github.io/pipeit-weekend/
 
 ## Project Overview
 
-This project demonstrates my understanding of Continuous Integration and Continuous Deployment (CI/CD) using GitHub Actions.
+This project demonstrates my practical understanding of Continuous Integration and Continuous Deployment (CI/CD) using GitHub Actions.
 
 I built this project during PipeIt Weekend by SKILL.SCH. The pipeline automatically runs tests, builds a status page using a custom GitHub Action, and deploys the generated website to GitHub Pages.
 
@@ -22,7 +22,7 @@ It also includes a scheduled workflow that runs automatically every day.
 ## Repository Structure
 
 ```text
-pipeit-weekend/
+2.-Repository-name-pipeit-weekend/
 ├── .github/
 │   ├── workflows/
 │   │   ├── hello.yml
@@ -79,7 +79,7 @@ Through this project, I gained practical experience with:
 **Created by Samuel Eze Anayo**
 
 - GitHub: https://github.com/samueleze1
-- Project: https://github.com/samueleze1/pipeit-weekend
+- Project: https://github.com/samueleze1/2.-Repository-name-pipeit-weekend
 - Live Site: https://samueleze1.github.io/pipeit-weekend/
 
 Built as part of PipeIt Weekend by SKILL.SCH.
