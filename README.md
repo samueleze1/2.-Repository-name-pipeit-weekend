@@ -2,7 +2,7 @@
 
 [![CI/CD Pipeline](https://github.com/samueleze1/2.-Repository-name-pipeit-weekend/actions/workflows/pipeline.yml/badge.svg)](https://github.com/samueleze1/2.-Repository-name-pipeit-weekend/actions/workflows/pipeline.yml)
 
-**Live Site:** https://samueleze1.github.io/pipeit-weekend/
+**Live Site:** [Live Site](https://samueleze1.github.io/2.-Repository-name-pipeit-weekend/)
 
 ## Project Overview
 
